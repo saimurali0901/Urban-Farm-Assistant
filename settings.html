@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Settings - Urban Farming Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="bar">
+          <a href="index.html" class="name">Urban Farming Simulator</a>
+          
+       <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="mygarden.html">My Garden</a></li>
+          <li><a href="plantencyclopedia.html">Plant Library</a></li>
+          <li><a href="settings.html">Settings</a></li>
+      </ul>
+      </div>        
+  </nav>
+
+  <h1>⚙️ Settings</h1>
+
+  <div class="settings-container">
+    <label>
+      Choose Theme:
+      <select id="themeSelect">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+
+    <label>
+      Enable Notifications:
+      <input type="checkbox" id="notificationsToggle">
+    </label>
+
+    <label>
+      Select Country (for weather):
+      <input type="text" id="countryInput" placeholder="e.g., India">
+    </label>
+
+    <button onclick="saveSettings()">💾 Save Settings</button>
+  </div>
+
+  <script src="settings.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>

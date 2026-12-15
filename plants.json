@@ -1,0 +1,215 @@
+[
+  {
+    "name": "Tomato",
+    "sunlight": "Full Sun",
+    "water": "Medium",
+    "soil": "Well-drained",
+    "description": "Tomatoes are warm-season crops that need consistent watering and lots of sun."
+    
+  },
+  {
+    "name": "Basil",
+    "sunlight": "Full Sun",
+    "water": "Medium",
+    "soil": "Moist, well-drained",
+    "description": "Basil thrives in warm weather and is a great companion plant for tomatoes."
+  },
+  {
+    "name": "Mint",
+    "sunlight": "Partial Shade",
+    "water": "High",
+    "soil": "Rich, moist",
+    "description": "Mint grows quickly and can become invasive, best grown in containers."
+  },
+  {
+    "name": "Carrot",
+    "sunlight": "Full Sun",
+    "water": "Medium",
+    "soil": "Loose, sandy",
+    "description": "Carrots grow best in loose soil and need thinning as they mature."
+  },
+  {
+    "name": "Spinach",
+    "sunlight": "Partial Shade",
+    "water": "High",
+    "soil": "Moist, fertile",
+    "description": "Spinach is a cool-season crop packed with nutrients, great for early spring or fall."
+  },
+  {
+    "name": "Lettuce",
+    "sunlight": "Partial Shade",
+    "water": "Medium",
+    "soil": "Moist, well-drained",
+    "description": "Lettuce grows quickly and is ideal for small garden spaces and containers."
+  },
+  {
+    "name": "Rosemary",
+    "sunlight": "Full Sun",
+    "water": "Low",
+    "soil": "Sandy, well-drained",
+    "description": "Rosemary is a drought-tolerant herb that thrives in full sun and needs little water."
+  },
+  {
+    "name": "Zucchini",
+    "sunlight": "Full Sun",
+    "water": "Medium",
+    "soil": "Rich, well-drained",
+    "description": "Zucchini is a fast-growing summer squash that needs space and regular harvesting."
+  },
+  {
+    "name": "Strawberry",
+    "sunlight": "Full Sun",
+    "water": "High",
+    "soil": "Slightly acidic, rich",
+    "description": "Strawberries are perennial fruits that love the sun and need consistent moisture."
+  },
+  {
+    "name": "Chili Pepper",
+    "sunlight": "Full Sun",
+    "water": "Medium",
+    "soil": "Well-drained, warm",
+    "description": "Chili peppers add spice to dishes and thrive in warm, sunny conditions."
+  },
+    {
+      "name": "Cabbage",
+      "sunlight": "Full Sun to Partial Shade",
+      "water": "Medium",
+      "soil": "Well-drained, fertile",
+      "description": "Cabbage grows best in cooler climates and is used in many salads and cooked dishes."
+    },
+    {
+      "name": "Zucchini",
+      "sunlight": "Full Sun",
+      "water": "High",
+      "soil": "Moist, well-drained",
+      "description": "Zucchini is a summer squash that produces prolifically in warm weather."
+    },
+    {
+      "name": "Parsley",
+      "sunlight": "Partial Shade",
+      "water": "Medium",
+      "soil": "Moist, loamy",
+      "description": "Parsley is a biennial herb used as a garnish and in culinary seasoning."
+    },
+    {
+      "name": "Eggplant",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Well-drained, fertile",
+      "description": "Eggplant is a warm-season crop that grows purple, spongy fruits."
+    },
+    {
+      "name": "Peas",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Loamy, moist",
+      "description": "Peas grow on vines and prefer cooler temperatures for optimal yield."
+    },
+    {
+      "name": "Cucumber",
+      "sunlight": "Full Sun",
+      "water": "High",
+      "soil": "Fertile, well-drained",
+      "description": "Cucumbers need a lot of water and grow quickly with proper sunlight."
+    },
+    {
+      "name": "Beetroot",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Loamy, well-drained",
+      "description": "Beetroot is a root vegetable known for its deep red color and earthy flavor."
+    },
+    {
+      "name": "Cauliflower",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Rich, moist",
+      "description": "Cauliflower produces a compact white head and grows best in cool climates."
+    },
+    {
+      "name": "Okra",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Fertile, well-drained",
+      "description": "Okra is a warm-weather crop that produces edible seed pods used in soups and stews."
+    },
+    {
+      "name": "Celery",
+      "sunlight": "Full Sun to Partial Shade",
+      "water": "High",
+      "soil": "Moist, nutrient-rich",
+      "description": "Celery requires consistent watering and is commonly used in salads and cooking."
+    },
+    {
+      "name": "Dill",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Well-drained, sandy",
+      "description": "Dill is an aromatic herb used in pickling and seasoning various dishes."
+    },
+    {
+      "name": "Onion",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Loamy, well-drained",
+      "description": "Onions are versatile root vegetables used widely in culinary dishes."
+    },
+    {
+      "name": "Garlic",
+      "sunlight": "Full Sun",
+      "water": "Low",
+      "soil": "Well-drained, sandy",
+      "description": "Garlic is a hardy bulb plant that requires minimal watering and rich soil."
+    },
+    {
+      "name": "Kale",
+      "sunlight": "Full Sun to Partial Shade",
+      "water": "Medium",
+      "soil": "Moist, fertile",
+      "description": "Kale is a cold-tolerant leafy green high in nutrients and antioxidants."
+    },
+    {
+      "name": "Radish",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Loose, sandy",
+      "description": "Radishes grow quickly and are great for spring and fall planting."
+    },
+    {
+      "name": "Turnip",
+      "sunlight": "Full Sun to Partial Shade",
+      "water": "Medium",
+      "soil": "Fertile, moist",
+      "description": "Turnips are root vegetables with edible leaves and nutritious bulbs."
+    },
+    {
+      "name": "Broccoli",
+      "sunlight": "Full Sun",
+      "water": "Medium",
+      "soil": "Moist, fertile",
+      "description": "Broccoli is a cool-season crop known for its large flowering head and nutritional value."
+    },
+    {
+      "name": "Chives",
+      "sunlight": "Full Sun to Partial Shade",
+      "water": "Medium",
+      "soil": "Well-drained, fertile",
+      "description": "Chives are a hardy herb with mild onion flavor used in garnishes and dishes."
+    },
+    {
+      "name": "Sweet Corn",
+      "sunlight": "Full Sun",
+      "water": "High",
+      "soil": "Rich, well-drained",
+      "description": "Sweet corn requires warm soil and space to grow tall and produce sweet ears."
+    },
+    {
+      "name": "Pumpkin",
+      "sunlight": "Full Sun",
+      "water": "High",
+      "soil": "Rich, moist",
+      "description": "Pumpkins are large vine-growing fruits often used in pies and autumn decorations."
+    }
+  
+  
+]

@@ -1,0 +1,95 @@
+.name{
+    font-size: 35px;
+    font-weight: 600;
+    color:rgb(19, 19, 18);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+.li{
+    list-style: none;
+    display: inline-block;
+    justify-content: center;
+    display: flex;
+    
+}
+.bar{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-left: 15px;
+    padding-right: 15px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    list-style: none;
+    border-bottom: green;
+}
+.nav{
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+    text-decoration: none;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eefbee;
+    padding: 20px;
+  }
+.plant-card {
+    border: 1px solid green;
+    padding: 16px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #fff;
+    width: 300px;
+  }
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+::-webkit-scrollbar {
+    width: 20px;
+}
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background: #beef00; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #000000; 
+} 
+#category-filters button {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card {
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin: 10px;
+    border-radius: 8px;
+    width: 250px;
+    background-color: #f9f9f9;
+  }
+  .grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }

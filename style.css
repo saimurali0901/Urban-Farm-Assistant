@@ -1,0 +1,289 @@
+.name{
+    font-size: 35px;
+    font-weight: 600;
+    color:rgb(19, 19, 18);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+.li{
+    list-style: none;
+    display: inline-block;
+    justify-content: center;
+    display: flex;
+    
+}
+.bar{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-left: 15px;
+    padding-right: 15px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    list-style: none;
+    border-bottom: 2px solid #45a049;
+}
+.nav{
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-bottom: 2px solid #45a049;
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+    text-decoration: none;
+}
+button{
+    margin-left: 3px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 80px;
+    font-weight: bold;
+    font-size: 10px;
+    background-color: transparent;
+
+}
+body{
+    background-color:  white;
+}
+h3{
+    font-family:'Times New Roman', Times, serif ;
+    text-align: center;
+    font-size: 100px;
+    line-height: 1.5;
+  display: inline-block;
+  vertical-align: middle;
+}
+::-webkit-scrollbar {
+    width: 20px;
+  }
+  
+  /* Track */
+  ::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey; 
+    border-radius: 10px;
+  }
+   
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #beef00; 
+    border-radius: 10px;
+  }
+  
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #000000; 
+  } 
+p{
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#camera-container {
+  display: flex;
+  justify-content: flex-end; /* Align video container to the right */
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 30px;
+  padding-right: 20px;
+  width: 100%; /* Make the camera container take up full width */
+}
+
+/* Style for the Video Element (Camera) */
+#video {
+  border: 5px solid #4CAF50; /* Green border around the camera */
+  border-radius: 10px; /* Rounded corners for the border */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Slight shadow to make it pop */
+  max-width: 25%; /* Limit the size of the video */
+  max-height: 50vh; /* Limit height to 80% of the viewport height */
+  place-items: center;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Capture Button Styles */
+#capture-button {
+  padding: 10px 20px;
+  font-size: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border-color: black;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 0px;
+}
+
+#capture-button:hover {
+  background-color: #0a0a0a;
+}
+
+/* Styles for Captured Image Section */
+#photo {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#photo-img {
+  width: 320px;
+  height: 240px;
+  border: 2px solid #ddd;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+.camera{
+width: 500px;
+height: 75px;
+font-size: 16px;
+background-color: #4CAF50;
+color: white;
+border-color: black;
+border-radius: 5px;
+left: 50%;
+
+}
+button:hover {
+  background-color: #bc2525;
+}
+#captured-image {
+  width: 640px;
+  height: 480px;
+  border: 2px solid #060606;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 5px solid #45a049;
+  resize: none;
+}
+
+#task-section, #captured-plant {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.animation-wrapper {
+  width: 100%;
+  height: 60px;
+  overflow: hidden;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.scroll-text {
+  position: absolute;
+  white-space: nowrap;
+  font-size: 24px;
+  font-weight: bold;
+  color: green;
+  animation: scroll-right 30s linear infinite;
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.god{
+  background-color: #45a049;
+  width: 100px;
+  font-family: 'Times New Roman', Times, serif;
+  top: 50px;
+  bottom: 50px
+  
+}
+.nigga{
+  background-color: #45a049;
+  width: 100px;
+  font-family: 'Times New Roman', Times, serif;
+  top: 50px;
+  bottom: 50px;
+}
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+h1 {
+  color: green;
+}
+#my-garden-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+.plant-card {
+  border: 2px solid green;
+  border-radius: 10px;
+  margin: 15px;
+  padding: 10px;
+  width: 220px;
+  background-color: #f4fff4;
+}
+.plant-card img {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+}
+.plant-card p {
+  margin: 5px 0;
+}
+.settings-container {
+  background: white;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.settings-container label {
+  display: block;
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.capture{
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+.weather{
+border: 2px solid #000000;
+width: 275px;
+height: 150px;
+}
+.nigga{
+  width: 250px;
+  height: 75px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border-color: black;
+  border-radius: 5px;
+  left: 50%;
+}
